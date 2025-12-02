@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import Student from "./Student";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "20px" }}>
+      <h1>Student List</h1>
+
+      <Student name="Nivedita" age={19} course="AI/ML" />
+      <Student name="Kinjal" age={19} course="Computer Science Engineering" />
+      <Student name="kshitija" age={20} course="Computer Science Engineering" />
+      <Student name="Sneha" age={20} course="Computer Science Engineering" />
+      <Student name="Aavani" age={19} course="Computer Science Engineering" />
+      <Student name="Sweta" age={22} course="IT" />
     </div>
   );
 }
 
 export default App;
+
